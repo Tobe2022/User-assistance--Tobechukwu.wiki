@@ -3,6 +3,12 @@
 
 ![Kraken Photo](https://github.com/Tobe2022/User-assistance--Tobechukwu/blob/main/kraken.jpg)
 
+<div align="left">
+      <a href="https://youtu.be/3Xy2i9CCNPU">
+         <img src="https://i.ytimg.com/vi/3Xy2i9CCNPU/maxresdefault.jpg" style="width:100%;">
+      </a>
+</div>
+
 [My mail](mailto:timothysoldierboy@gmail.com)
 
 1. [Introduction](#Introduction)
